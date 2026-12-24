@@ -12,7 +12,6 @@ I am developing practical Data Analytics capabilities through structured trainin
 
 - Business Analytics
 - Data Analytics
-- Business Intelligence
 - Operations Management
 - Supply Chain & Logistics
 - Business Performance Analysis
@@ -60,10 +59,6 @@ Lakshmi Narayana College | 2019–2022
 - ESAF Small Finance Bank – Relationship Officer Trainee
 - Flipkart Pvt. Ltd. – Data Entry Operator
 
-## 🏅 Certifications
-
-- Power BI – IIM Calcutta
-- Retail Management – IIM Calcutta
 
 ## 📚 Currently Learning
 
