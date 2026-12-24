@@ -1,6 +1,6 @@
 # Hi, I'm Kailasnath K H 👋
 
-### Business Analytics | Data Analytics | Operations Management | Supply Chain & Logistics
+### Data Analytics | Marketing Management | Supply Chain & Logistics | Finance
 
 Welcome to my GitHub profile!
 
@@ -10,11 +10,10 @@ I am developing practical Data Analytics capabilities through structured trainin
 
 ## 🎯 Areas of Interest
 
-- Business Analytics
 - Data Analytics
-- Operations Management
+- Marketing 
 - Supply Chain & Logistics
-- Business Performance Analysis
+- Finance
 
 ## 🛠️ Technical Skills
 
@@ -66,7 +65,6 @@ Lakshmi Narayana College | 2019–2022
 - SQL and MySQL
 - Python for Data Analysis
 - Power BI
-- Business Intelligence
 
 ## 📫 Connect With Me
 
